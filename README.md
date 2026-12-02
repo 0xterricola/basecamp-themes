@@ -12,6 +12,9 @@ Three colour themes for [Logos Basecamp](https://github.com/logos-co/logos-basec
 
 1. Download a theme's `theme.json` (open it above, then "Download raw file").
 2. In Basecamp, open **Settings → Appearance → Add custom theme…** and choose the file.
+
+   ![Settings → Appearance](appearance.png)
+
 3. It's applied right away. You can switch back to Dark, or remove the theme, on the same page.
 
 ## What a theme can change
